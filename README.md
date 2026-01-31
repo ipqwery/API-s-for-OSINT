@@ -20,6 +20,12 @@
 
 Thank you for following me! https://cybdetective.com
 
+---
+
+> **SECURITY NOTICE:** Malicious GitHub repositories disguised as OSINT tools are actively targeting security researchers and OSINT practitioners. Before cloning or running any tool, verify the account history, inspect the code, and sandbox unknown software. Five major campaigns (Stargazers Ghost Network, PyStoreRAT, Webrat, Banana Squad, SmartLoader/Lumma) have been documented between 2024-2026 using fake stars, AI-generated content, and trojanized code. Read the full threat briefing: **[OSINT-OPSEC.md](OSINT-OPSEC.md)**
+
+---
+
 ## Table of contents
 
 - [APIs](#phone-number-lookup-and-verification)
@@ -76,9 +82,10 @@ Thank you for following me! https://cybdetective.com
  | Netlas.io |   https://netlas-api.readthedocs.io/en/latest/            |  Search engine for Internet connected host and devices. Read more at [Netlas CookBook](https://github.com/netlas-io/netlas-cookbook)   |   Partly FREE       |
  | Fofa.so   | https://fofa.so/static_pages/api_help |  Search engine for Internet connected host and devices | ???            |
  | Censys.io | https://censys.io/api                 | Search engine for Internet connected host and devices    | Partly FREE           |
- |Hunter.how | https://hunter.how/search-api              |   Search engine for Internet connected host and devices  |  Partly FREE       |
- |Fullhunt.io |  https://api-docs.fullhunt.io/#introduction             | Search engine for Internet connected host and devices   |    Partly FREE     |
+ | Hunter.how | https://hunter.how/search-api              |   Search engine for Internet connected host and devices  |  Partly FREE       |
+ | Fullhunt.io |  https://api-docs.fullhunt.io/#introduction             | Search engine for Internet connected host and devices   |    Partly FREE     |
  | IPQuery.io | https://ipquery.io | API for ip information such as ip risk, geolocation data, and asn details | FREE |
+ | Hunt.io | https://hunt.io/products/cyber-threat-enrichment-api | Complete Domain and IP Enrichment  | Free demo |
 
 
 ## Universal OSINT APIs
@@ -223,6 +230,7 @@ Thank you for following me! https://cybdetective.com
 | Voila Norbert | https://www.voilanorbert.com/api/ | Find anyone's email address and ensure your emails reach real people                                                                                                              | from $49 in month                                  |
 | Kickbox       | https://open.kickbox.com/         | Email verification API                                                                                                                                                            | FREE                                               |
 | FachaAPI       | https://api.facha.dev/         | Allows checking if an email domain is a temporary email domain                                                                                                                                                            | FREE                                               |
+| OSINT Industries      | https://www.osint.industries/         | A powerful OSINT (Open-Source Intelligence) platform designed for investigators, analysts, and organizations to uncover digital footprints and gather real-time intelligence. It enables users to search emails, phone numbers, and other selectors to reveal online presence, perform background checks, and conduct digital investigations with unmatched accuracy and immediate insights                                                                                                                                                           | Free for non-profits; pricing for others varies                                               |
 
 
 
@@ -398,14 +406,17 @@ Thank you for following me! https://cybdetective.com
   | Name                           | Link                                                          | Description                                                                   | Price                            |
   | ------------------------------ | ------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------- |
   | Google Custom Search JSON API  | https://developers.google.com/custom-search/v1/overview       | Search in Google                                                              | 100 requests FREE                |
+  | Memex Marginalia API |  https://memex.marginalia.nu/projects/edge/api.gmi |  Open source search engine. No ads, no AI. "Indexing the small, old and weird web"(c) Search blogs, forums, plain text sites and more.      | FREE   |     
   | Serpstack                      | https://serpstack.com/                                        | Google search results to JSON                                                 | FREE                             |
   | Serpapi                        | https://serpapi.com                                           | Google, Baidu, Yandex, Yahoo, DuckDuckGo, Bint and many others search results | $50/5000 searches/month          |
   | Bing Web Search API            | https://www.microsoft.com/en-us/bing/apis/bing-web-search-api | Search in Bing (+instant answers and location)                                | 1000 transactions per month FREE |
   | WolframAlpha API               | https://products.wolframalpha.com/api/pricing/                | Short answers, conversations, calculators and many more                       | from $25 per 1000 queries        |
   | DuckDuckgo Instant Answers API | https://duckduckgo.com/api                                    | An API for some of our Instant Answers, not for full search results.          | FREE                             |
-  
-  | Memex Marginalia |  https://memex.marginalia.nu/projects/edge/api.gmi | An API for new privacy search engine          | FREE                             |
-  
+  | Scraping Bee Google Search API | https://www.scrapingbee.com/features/google/  |         | from $49/mo  |
+  | ZenSerp | https://zenserp.com/  |   Google, Yandex, Bing and YouTube search API      |  50 searches/months free |
+  | ScraperAPI | https://www.scraperapi.com/   |  Google Search API       | from $49/mo   |
+
+
   
   
 ## News analyze
@@ -562,6 +573,18 @@ Thank you for following me! https://cybdetective.com
 
 
 
+## Support This Project
+
+If this collection is useful to you, consider supporting independent OSINT research:
+
+| Network | Address |
+|---------|---------|
+| Lightning | `lesslace72@walletofsatoshi.com` |
+| Bitcoin | `bc1qh2cnzmrp2pj0x2n22gfhshjnlzya9aagpuntyg` |
+| Ethereum (ERC20) | `0xd6aCF08BE2fCC2cB1f443d620d5DDe93ba02aDfA` |
+| BNB (BEP20) | `0xd6aCF08BE2fCC2cB1f443d620d5DDe93ba02aDfA` |
+
+
 ## Contributing
 Contributions are always welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
 
@@ -572,3 +595,7 @@ Contributions are always welcome! Please read the [contribution guidelines](CONT
 ![cc license](https://i.creativecommons.org/l/zero/1.0/88x31.png)
 
 This work is licensed under a [CC0 1.0 Universal](LICENSE.md) license.
+
+---
+
+**[An0myl0u5 Research and Development](https://github.com/An0myl0u5-Lite)**
